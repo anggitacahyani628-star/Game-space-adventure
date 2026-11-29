@@ -1,0 +1,180 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    background: #070b1c;
+}
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+    overflow: auto;
+    position: relative;
+    background:
+        linear-gradient(rgba(4, 9, 25, 0.45), rgba(4, 9, 25, 0.65)),
+        url("assets/space.bg1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.4;
+    z-index: 0;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#72caff 1px, transparent 1px),
+        radial-gradient(#b7a2ff 1px, transparent 1px);
+    background-size: 80px 80px, 120px 120px, 180px 180px;
+    background-position: 0 0, 40px 40px, 100px 80px;
+    animation: starsMove 40s linear infinite;
+}
+
+@keyframes starsMove {
+    from {
+        background-position: 0 0, 40px 40px, 100px 80px;
+    }
+
+    to {
+        background-position: 300px 500px, 500px 300px, 700px 600px;
+    }
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    border: 1px solid rgba(120, 160, 255, 0.25);
+    border-radius: 22px;
+    background: rgba(12, 18, 43, 0.92);
+    box-shadow: 0 0 50px rgba(65, 100, 255, 0.15);
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+#logocanvas {
+    display: block;
+    margin: 0 auto 15px auto;
+    width: 120px;
+    height: auto;
+}
+
+.logo {
+    color: #70eaff;
+    margin-bottom: 10px;
+    text-shadow: 0 0 25px #40cfff;
+    mix-blend-mode: screen;
+}
+
+.logo img {
+    width: 150px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.subtitle {
+    color: #7be8ff;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+h1 span {
+    color: #79eaff;
+}
+
+.description {
+    color: #aab4d0;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 15px 0 30px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8fa9ff;
+    margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #26345c;
+    background: #101a38;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #68e3ff;
+    box-shadow: 0 0 12px rgba(104, 227, 255, 0.15);
+}
+
+.start-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #37bfff, #8365ff);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(91, 175, 255, 0.4);
+}
+
+.footer-text {
+    margin-top: 30px;
+    color: #5f709b;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 28px 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}

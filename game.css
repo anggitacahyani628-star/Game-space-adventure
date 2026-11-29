@@ -1,0 +1,84 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.game-body {
+    min-height: 100vh;
+    background: #050816;
+    color: #e8ecff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.space-background {
+    position: fixed;
+    inset: 0;
+    background: #0a1238 url("assets/Space-bg1.jpeg") center / cover no-repeat;
+    z-index: -1;
+}
+
+.hud {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 16px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hud-item span { color: #5ee7ff; font-weight: bold; }
+
+.game-container {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+}
+
+#gameCanvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #02040f;
+    border: 2px solid #5ee7ff55;
+    border-radius: 12px;
+    box-shadow: 0 0 30px #5ee7ff33;
+    touch-action: none;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: #02040fdd;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    padding: 24px;
+}
+
+.overlay.hidden { display: none; }
+
+.overlay h2 { font-size: 32px; color: #5ee7ff; }
+.overlay p { line-height: 1.6; color: #b8c0e8; }
+
+.start-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #5ee7ff, #8b5cf6);
+    color: #02040f;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.start-btn:hover { filter: brightness(1.15); }
+
+.back-link { color: #8b95c9; font-size: 13px; text-decoration: none; }
+.back-link:hover { color: #5ee7ff; }

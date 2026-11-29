@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Space Adventure - Game</title>
+        <link rel="stylesheet" href="game.css">
+    </head>
+    <body class="game-body">
+        <div class="space-background"></div>
+
+        <header class="hud">
+            <div class="hud-item">PILOT: <span id="playerName">-</span></div>
+            <div class="hud-item">LEVEL: <span id="levelName">-</span></div>
+            <div class="hud-item">SKOR: <span id="score">-</span></div>
+            <div class="hud-item">NYAWA: <span id="lives">-</span></div>
+        </header>
+
+        <main class="game-container">
+            <canvas id="gameCanvas" width="480" height="640"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="overlayTitle">SIAP?</h2>
+                <p id="overlayText">Gerakkan pesawat dengan panah  ← → atau sentuh layar.<br>Tekan spasi untuk menembak</p>
+                <button id="startBtn" class="start-btn">MULAI MISI</button>
+                <a href="index.html" class="back-link">Kembali ke login</a>
+            </div>
+        </main>
+
+        <script src="game.js"></script>
+    </body>
+</html>

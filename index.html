@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Space Adventure</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="login-body">
+        <div class="space-background"></div>
+
+        <main class="login-container">
+            <div class="logo">
+                <img src="assets/logo2.jpeg" alt="space adventure logo" class="Logo">
+            </div>
+
+            <p class="subtitle">MISI GALAKSI</p>
+            <h1>Space <span>Adventure</span></h1>
+            <p class="description">
+                Jelajahi galaksi. Hindari asteroid. Bertahanlah dalam misi.
+            </p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter your username" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="level">LEVEL MISI</label>
+                    <select id="level">
+                        <option value="easy">Mudah</option>
+                        <option value="medium">Sedang</option>
+                        <option value="hard">Susah</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="start-btn">
+                    START
+                </button>
+            </form>
+
+            <p class="footer-text">2026 SPACE ADVENTURE</p>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
